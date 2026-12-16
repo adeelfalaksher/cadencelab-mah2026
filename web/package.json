@@ -26,6 +26,6 @@
     "@axe-core/playwright": "^4.13.0",
     "@sparticuz/chromium": "^138.0.2",
     "@vitejs/plugin-react": "^6.1.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.4"
   }
 }
